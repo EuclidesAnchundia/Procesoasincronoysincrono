@@ -1,0 +1,19 @@
+{
+  "name": "practica-1-web-2",
+  "version": "1.0.0",
+  "description": "simulacion de tareas asincronicas y sincornas",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "author": "Euclides Anchundia",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
